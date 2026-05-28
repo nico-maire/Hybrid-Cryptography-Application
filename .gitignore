@@ -1,0 +1,14 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Otros archivos de configuración de editores
+.vscode/
+.idea/
